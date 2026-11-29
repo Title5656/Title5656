@@ -1,43 +1,8 @@
 {
   "username": "Title5656",
-  "generatedAt": "2026-11-28T08:54:04.105630+00:00",
+  "generatedAt": "2026-11-29T08:42:55.097773+00:00",
   "isDemo": false,
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1857,6 +1822,11 @@
       "date": "2026-11-28",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "level": 0
     }
   ],
   "stats": {
@@ -1866,11 +1836,11 @@
     "longestStreak": 25,
     "longestFrom": "2026-10-17",
     "longestTo": "2026-11-10",
-    "currentStreak": 1,
-    "currentFrom": "2026-11-27",
-    "currentTo": "2026-11-27",
-    "startDate": "2025-11-23",
-    "endDate": "2026-11-28"
+    "currentStreak": 0,
+    "currentFrom": null,
+    "currentTo": null,
+    "startDate": "2025-11-30",
+    "endDate": "2026-11-29"
   },
   "coverage": {
     "anonymizedPrivateContributions": 150,
