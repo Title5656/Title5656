@@ -10,6 +10,7 @@
 - ⚡ [WattWise](https://github.com/Title5656/WattWise) — Household energy usage simulator
 - 🌱 [Study Garden](https://github.com/Title5656/study-garden) — Interactive Thai exam preparation site with flashcards and quizzes
 - 🍣 [Sushiro Count](https://github.com/Title5656/Sushi-Count-) — A simple web app to count Sushiro plates, calculate total costs, and track your dining budget.
+- 📈 [Why I Own](https://github.com/Title5656/why-i-own) — An investing skill that helps long-term investors review stocks and track why they own them.
 
 
 <!-- contribution-skyline:start -->
