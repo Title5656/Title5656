@@ -13,7 +13,7 @@
 
 
 <!-- contribution-skyline:start -->
-## My Contribution Skyline
+## My Contribution
 
 [![My animated GitHub Contribution Skyline](./contribution-skyline.gif)](https://title5656.github.io/Title5656/)
 
